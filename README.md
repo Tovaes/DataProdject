@@ -8,6 +8,5 @@ The original dataset was found from a  student stress survey available as it fol
 ![Average Student Survey Ratings](sleep_bar_plot.png)
 Comparing these averages helps identify which factors may be more strongly associated with stress.  
 The dataset used for this visualization comes from the same public source:  
-(https://www.kaggle.com/datasets/whenamancodes/student-stress-factors)
 ## Project Instructions
 (https://github.com/teacher-aj/HeschelCS/blob/main/project_02_visualizing_datasets/README.md)
